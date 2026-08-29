@@ -1,0 +1,7 @@
+# Examples where this might be relevant:
+# - Documentation projects with markdown files
+# - Configuration repositories
+# - Text-based content management
+
+# No build artifacts, dependencies, or temporary files detected in changes
+# Source files like .md are intentionally not ignored as they appear to be documentation/content files
